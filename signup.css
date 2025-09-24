@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    /* height: 100vh; */
+    font-family: Arial, sans-serif;
+  }
+  img{
+    width: 160px;
+    height: 95px;
+  }
+  .logo{
+    height: 95px;
+  }
+  .container{
+    display: flex;
+    align-items: center;
+    /* height: 100vh; */
+    justify-content: center;
+    flex-direction: column;
+  }
+  .login-container{
+  border: 1px solid rgba(186, 178, 178, 0.463);
+  padding: 30px 30px;
+  border-radius: 20px;
+  width: 400px;
+  margin-bottom: 35px;
+}
+  h2 {
+    font-size: 40px;
+    font-weight: lighter;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  label{
+    font-size: 14px;
+    font-weight: bold;
+  }
+  input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid #b6b5b5b3;
+    border-radius: 2px;
+    box-sizing: border-box;
+  }
+  .continue-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #efb802;
+    border: none;
+    color: #212121;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .continue-btn:hover{
+    background-color: #dcaa04;
+  }
+  li{
+    list-style: none;
+  }
+  .terms {
+    margin-top: 25px
+  }
+  .txt{
+    font-size: 12.5px;
+  }
+  .cool{
+    margin-top: 25px;
+    font-size: 13px;
+  }
+  .cool a{
+  text-decoration: none;
+  }
+  hr{
+    margin-top: 18px;
+    margin-bottom: 18px ;
+    border: 1px solid rgba(223, 217, 217, 0.63);
+  }
+  .cool p{
+    margin-bottom: 10px;
+  }
+  .buying{
+    font-weight: 600;
+  }
+  a {
+    color: #39639e;
+    list-style: none;
+  }
+  a:hover{
+    text-decoration: underline;
+    color: red;
+  }
+  .signin {
+    text-decoration: none;
+  }
+  ul{
+    display: flex;
+    justify-content: space-between;
+    width: 260px;
+    margin: 0 auto;
+    margin-bottom: 25px;
+  }
+  i{
+    font-size: 10px;
+    color: #39639e;
+  }
+  .footer-items{
+    margin-top: -30px;
+    font-size: 12.5px;
+  }
+  footer{
+    width: 100%;
+    /* height: 40vh; */
+    background-color: #d7d4d471;
+    padding: 50px;
+  }
+  
+  footer a{
+    text-decoration: none;
+  }
+  footer p{
+    margin-top: -8px;
+    text-align: center;
+  }
